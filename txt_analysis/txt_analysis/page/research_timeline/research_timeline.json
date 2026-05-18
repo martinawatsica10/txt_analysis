@@ -1,0 +1,22 @@
+{
+ "content": null,
+ "docstatus": 0,
+ "doctype": "Page",
+ "icon": "calendar",
+ "idx": 0,
+ "modified": "2026-04-21 14:00:00",
+ "module": "Txt Analysis",
+ "name": "research-timeline",
+ "page_name": "research-timeline",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Desk User"
+  }
+ ],
+ "standard": "Yes",
+ "system_page": 0,
+ "title": "Activity timeline"
+}

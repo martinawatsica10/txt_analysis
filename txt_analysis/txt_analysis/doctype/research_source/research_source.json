@@ -1,0 +1,173 @@
+{
+ "actions": [],
+ "allow_copy": 1,
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:source_name",
+ "creation": "2026-04-20 00:00:00",
+ "doctype": "DocType",
+ "document_type": "Document",
+ "engine": "InnoDB",
+ "field_order": [
+  "source_name",
+  "source_type",
+  "link_sources",
+  "column_break_1",
+  "date_entry",
+  "ownership",
+  "importance",
+  "country",
+  "city",
+  "section_break_details",
+  "description",
+  "column_break_hfnr",
+  "accounts",
+  "section_break_rbnk",
+  "note"
+ ],
+ "fields": [
+  {
+   "fieldname": "source_name",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Source Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "source_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Type",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "link_sources",
+   "fieldtype": "Small Text",
+   "label": "Link / Reference",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "importance",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Importance",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "country",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "Country",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "City",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "date_entry",
+   "fieldtype": "Date",
+   "label": "Date Entry"
+  },
+  {
+   "fieldname": "ownership",
+   "fieldtype": "Data",
+   "label": "Ownership"
+  },
+  {
+   "fieldname": "section_break_details",
+   "fieldtype": "Section Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text Editor",
+   "label": "Description"
+  },
+  {
+   "fieldname": "accounts",
+   "fieldtype": "Small Text",
+   "label": "Accounts"
+  },
+  {
+   "fieldname": "note",
+   "fieldtype": "Text",
+   "label": "Note"
+  },
+  {
+   "fieldname": "column_break_hfnr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_rbnk",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "icon": "fa fa-book",
+ "description": "Who or what produced the material (outlet, person, channel). Contents inherit geographic and type context from the source.",
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "group": "Contents",
+   "link_doctype": "Research Content",
+   "link_fieldname": "source"
+  }
+ ],
+ "modified": "2026-04-20 22:05:37.556867",
+ "modified_by": "soso@so.com",
+ "module": "Txt Analysis",
+ "name": "Research Source",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 0,
+   "export": 1,
+   "import": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Desk User",
+   "share": 0,
+   "write": 0
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "source_name",
+ "track_changes": 1
+}

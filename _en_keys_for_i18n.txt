@@ -1,0 +1,308 @@
+A research content item cannot reference itself in related contents.
+About
+Accounts
+Action Description
+Action Type
+Activity timeline
+All
+All contents + sources
+Analysis
+Analysis Date
+Analysis Doc
+Analysis by classification
+Analysis coverage
+Analysis date
+Analysis date from
+Analysis date to
+Analysis rows
+Analytics
+Analyzed
+Analyzed Contents
+Archived
+Attachment folder
+Attachment folder is only available after the document is saved.
+Average of Source_importance
+Average of source importance
+Avg
+Avg Content Importance
+Avg Source Importance
+Avg content importance
+Avg imp.
+Avg importance
+Bad Promise constructor
+Band
+Blue: sources. Green: research contents. Orange: analysis rows. Drag to pan, scroll to zoom. Double-click a node to open its document. Toggle node groups to simplify dense graphs.
+Body
+Bucket
+Capture
+Category
+City
+Classification
+Classification contains
+Cnt Importance
+Content
+Content Analysis
+Content Analysis Rows
+Content Count
+Content Date
+Content Doc
+Content Preview
+Content count
+Content created from
+Content created to
+Content over time
+Content pipeline
+Content preview
+Content rows
+Contents
+Contents With Analysis
+Contents w/ analysis
+Context
+Contradicts
+Coordinates
+Corroborates
+Count
+Country
+Country contains
+Coverage %
+Created
+Created from
+Created to
+Cross-content links
+Cross-links
+Cross-reference depth
+Cross-references
+Data Export
+Data Import
+Data export
+Data quality
+Date Entry
+Date range (optional)
+Description
+Desk User
+Details
+Distinct sources
+Distinct tokens
+Document
+Duplicate
+Duplicate related content: {0}
+Email
+Entity
+Entity rollup
+Export CSV
+Export JSON
+Export nodes CSV
+Export started
+Exported
+Field Name
+File
+Focus content (optional)
+Follow-up
+Frappe
+Frappe Support
+From (doc)
+From title
+From title contains
+Full library export
+Graph budget
+High importance
+Home
+IP Address
+Importance
+In Analysis
+Keyboard Shortcuts
+Last N days
+Last content
+Latitude/longitude or combined string (maps SQLite list_coordinates).
+Limit to source
+Link / Reference
+Link this item to other research contents (same story, follow-ups, corroboration, etc.). Shown on the relationship map.
+Load more
+Matches label, detail, document name, classification
+Max rows
+Max rows per category
+Medium importance
+Mentions
+Metric
+Minimum content count
+Minimum content rows
+Minimum importance
+Minimum mentions
+Missing analysis
+Month
+Monthly activity
+More reports & tools (sidebar)
+More reports &amp; tools (sidebar)
+Network library not available
+New Research Content
+New Value
+Newest first. Filters run on the server. Large limits use paged loading (Load more). Export includes everything loaded so far.
+No events match the current filters.
+No nodes to export — refresh or relax filters.
+No status
+Not analyzed
+Not permitted to access this document.
+Note
+Nothing to export — adjust filters or refresh.
+Old Value
+Open research content
+Opening File Manager…
+Optional 0–1 score for triage (analyst judgment).
+Other
+Ownership
+People
+People field
+Pipeline metric (average)
+Pipeline overview
+Pipeline status
+Places
+Places field
+Preview
+Primary Attachment
+Primary narrative or evidence item. Link a source, track pipeline status, attach files, and cross-reference related contents. Content Analysis rows extract entities and classifications.
+Print
+Print & email
+Print Format
+Promise
+Published
+Quick access: lists, pipeline, dashboards & reports
+Quick access: lists, pipeline, dashboards &amp; reports
+Recent Research Content
+Recent activity
+Recent contents
+Record ID
+Record type
+Refresh
+Related content
+Related contents
+Relation
+Relation type
+Relationship map
+Report
+Research Content
+Research Content Relation
+Research Content {0} does not exist.
+Research Contents
+Research Source
+Research Sources
+Research calendar
+Research contents
+Research relationship map
+Row count
+Row limit
+Rows
+Same actor / entity
+Same topic
+Search
+Server error
+Session ID
+Show analysis nodes
+Show contents
+Show sources
+Sides
+Single primary file; add more attachments via the sidebar File list after save.
+Source
+Source Doc
+Source Name
+Source Type
+Source importance (sum)
+Source name
+Source type
+Sources
+Sources (rows)
+Sources With Content
+Sources by type
+Sources dashboard
+Src Importance
+Strength
+Structured extraction for one research content: classification, entities (people, places, sides), and coordinates. Multiple analysis rows per content are allowed.
+Sum of Source_importance
+Sum of source importance
+Summary Metrics
+Supporting material
+System Health
+System Manager
+TA All Analysis Flat
+TA All Contents With Sources
+TA Analysis Coverage
+TA Avg Content Importance By Source
+TA Avg Importance By City
+TA Avg Importance By Country
+TA Classification Distribution
+TA Classification Overview
+TA Content Analysis Count
+TA Content By Source
+TA Content Importance Bands
+TA Content Rows By Country
+TA Content Stats By Source Type
+TA Content Without Analysis
+TA Contents With Analysis
+TA Countries Overview
+TA Cross Content Relations
+TA Data Quality Metrics
+TA Entity Rollup
+TA Geographic Distribution
+TA Monthly Activity
+TA Most Active Sources
+TA Most Analyzed Contents
+TA Overview Dashboard
+TA People Field Groups Legacy
+TA Pipeline Overview
+TA Places Field Groups Legacy
+TA Recent Additions 7 Days
+TA Recent Contents
+TA Research Content Pipeline
+TA Research Content Trend
+TA Research Contents Count
+TA Research Full Data
+TA Research Overview
+TA Research Sources Count
+TA SQL Sources Snapshot
+TA Source Importance Bands
+TA Source Statistics
+TA Source Type Avg Importance
+TA Source Types Distribution
+TA Sources By City
+TA Sources By Country
+TA Sources By Type
+TA Sources Without Content
+TA Summary Metrics
+TA Top Sources By Importance
+Table Name
+Target
+The relationship map requires the bundled vis-network assets. Run bench build --app txt_analysis after installing Node dependencies (yarn install in the txt_analysis app folder).
+The server returned a non-JSON response (HTTP {0}). Open Developer Tools → Network, select the failed request (e.g. savedocs), and read the Response tab to see the real error.
+Timestamp
+Title
+Title contains
+To (doc)
+To title
+To title contains
+Total Analysis Rows
+Total Contents
+Total Sources
+Total contents
+Triage
+Txt Analysis
+Txt Analysis home
+Txt Analysis: Analysis coverage report
+Txt Analysis: Content Analysis
+Txt Analysis: Content Kanban
+Txt Analysis: Full data report
+Txt Analysis: New Research Content
+Txt Analysis: Overview dashboard
+Txt Analysis: Research Contents
+Txt Analysis: Research Source dashboard view
+Txt Analysis: Research Sources
+Txt Analysis: Summary metrics report
+Txt Analysis: attachment folder ensure failed
+Type
+Unhandled promise rejection
+Unsupported DocType for Txt Analysis file folders.
+Value
+Values
+Who or what produced the material (outlet, person, channel). Contents inherit geographic and type context from the source.
+edge
+label
+node
+species

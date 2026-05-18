@@ -1,0 +1,125 @@
+{
+ "actions": [],
+ "allow_copy": 1,
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "hash",
+ "creation": "2026-04-20 00:00:00",
+ "doctype": "DocType",
+ "document_type": "Document",
+ "engine": "InnoDB",
+ "field_order": [
+  "content",
+  "classification",
+  "date_analysis",
+  "list_names_people",
+  "column_break_1",
+  "list_names_places",
+  "list_coordinates",
+  "section_break_sofo",
+  "list_sides"
+ ],
+ "fields": [
+  {
+   "fieldname": "content",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Research Content",
+   "options": "Research Content",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "classification",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Classification",
+   "search_index": 1
+  },
+  {
+   "fieldname": "date_analysis",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Analysis Date",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "list_names_people",
+   "fieldtype": "Text",
+   "label": "People"
+  },
+  {
+   "fieldname": "list_names_places",
+   "fieldtype": "Text",
+   "label": "Places"
+  },
+  {
+   "description": "Latitude/longitude or combined string (maps SQLite list_coordinates).",
+   "fieldname": "list_coordinates",
+   "fieldtype": "Small Text",
+   "label": "Coordinates"
+  },
+  {
+   "fieldname": "list_sides",
+   "fieldtype": "Text",
+   "label": "Sides"
+  },
+  {
+   "fieldname": "section_break_sofo",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "icon": "fa fa-search-plus",
+ "description": "Structured extraction for one research content: classification, entities (people, places, sides), and coordinates. Multiple analysis rows per content are allowed.",
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-20 22:08:10.013366",
+ "modified_by": "soso@so.com",
+ "module": "Txt Analysis",
+ "name": "Content Analysis",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 0,
+   "export": 1,
+   "import": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Desk User",
+   "share": 0,
+   "write": 0
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "classification",
+ "track_changes": 1
+}

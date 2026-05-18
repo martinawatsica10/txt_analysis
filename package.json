@@ -1,0 +1,17 @@
+{
+	"name": "txt_analysis",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build": "node esbuild.config.js && node scripts/copy-vendor-css.js"
+	},
+	"dependencies": {
+		"frappe-charts": "^2.0.0-rc27",
+		"frappe-datatable": "1.20.0",
+		"vis-data": "^7.1.9",
+		"vis-network": "^9.1.9"
+	},
+	"devDependencies": {
+		"esbuild": "^0.27.0"
+	}
+}

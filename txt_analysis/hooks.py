@@ -5,6 +5,16 @@ app_description = "Txt Analysis"
 app_email = "txt_analysis@gi.com"
 app_license = "mit"
 
+add_to_apps_screen = [
+	{
+		"name": "txt_analysis",
+		"title": "Txt Analysis",
+		"route": "/app/txt-analysis",
+		"logo": "/assets/txt_analysis/images/txt_analysis_logo.svg",
+		"has_permission": "txt_analysis.config.has_app_permission",
+	},
+]
+
 # Apps
 # ------------------
 
@@ -26,7 +36,14 @@ app_license = "mit"
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/txt_analysis/css/txt_analysis.css"
-# app_include_js = "/assets/txt_analysis/js/txt_analysis.js"
+app_include_js = [
+	"/assets/txt_analysis/js/txt_analysis_desk_api_error_compat.js",
+	"/assets/txt_analysis/js/txt_analysis_sidebar_header_safe.js",
+	"/assets/txt_analysis/js/txt_analysis_desk_charts_list_fix.js",
+	"/assets/txt_analysis/js/txt_analysis_autocomplete.js",
+	"/assets/txt_analysis/js/txt_analysis_desk_shortcuts.js",
+	"/assets/txt_analysis/js/ta_frappe_native_desk.js",
+]
 
 # include js, css files in header of web template
 # web_include_css = "/assets/txt_analysis/css/txt_analysis.css"
@@ -39,11 +56,12 @@ app_license = "mit"
 # webform_include_js = {"doctype": "public/js/doctype.js"}
 # webform_include_css = {"doctype": "public/css/doctype.css"}
 
-# include js in page
-# page_js = {"page" : "public/js/file.js"}
+# Relationship map page: load vis-network/DataSet bundle before page script (sets window.ta_vis).
+page_js = {"research-network": "public/js/bundles/ta_desk_libs.bundle.js"}
+page_css = {"research-network": "public/css/ta_vis_network.css"}
 
-# include js in doctype views
-# doctype_js = {"doctype" : "public/js/doctype.js"}
+# Form client scripts live next to each DocType (module/doctype/<scrub>/<scrub>.js); see Frappe FormMeta.add_code.
+# doctype_js = {"DocType": "public/js/optional_extra.js"}
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
@@ -70,8 +88,8 @@ app_license = "mit"
 # automatically create page for each record of this doctype
 # website_generators = ["Web Page"]
 
-# automatically load and sync documents of this doctype from downstream apps
-# importable_doctypes = [doctype_1]
+# Sync standard Dashboard / Dashboard Chart / Number Card JSON from the module folder on migrate.
+importable_doctypes = ["Dashboard", "Dashboard Chart", "Number Card"]
 
 # Jinja
 # ----------
@@ -138,39 +156,33 @@ app_license = "mit"
 # ---------------
 # Hook on document methods and events
 
-# doc_events = {
-# 	"*": {
-# 		"on_update": "method",
-# 		"on_cancel": "method",
-# 		"on_trash": "method"
-# 	}
-# }
+doc_events = {
+	"Research Content": {"on_update": "txt_analysis.utils.file_folders.document_on_update"},
+	"Research Source": {"on_update": "txt_analysis.utils.file_folders.document_on_update"},
+	"Content Analysis": {"on_update": "txt_analysis.utils.file_folders.document_on_update"},
+}
 
 # Scheduled Tasks
 # ---------------
 
-# scheduler_events = {
-# 	"all": [
-# 		"txt_analysis.tasks.all"
-# 	],
-# 	"daily": [
-# 		"txt_analysis.tasks.daily"
-# 	],
-# 	"hourly": [
-# 		"txt_analysis.tasks.hourly"
-# 	],
-# 	"weekly": [
-# 		"txt_analysis.tasks.weekly"
-# 	],
-# 	"monthly": [
-# 		"txt_analysis.tasks.monthly"
-# 	],
-# }
+scheduler_events = {
+	"daily": [
+		"txt_analysis.tasks.daily",
+	],
+}
+
+doctype_calendar_js = {
+	"Research Content": "public/js/research_content_calendar.js",
+}
 
 # Testing
 # -------
 
 # before_tests = "txt_analysis.install.before_tests"
+
+# Re-import module workspace (charts, shortcuts, layout) after each migrate so Desk edits
+# do not permanently replace the shipped command center.
+after_migrate = ["txt_analysis.install.after_migrate"]
 
 # Extend DocType Class
 # ------------------------------
@@ -258,4 +270,3 @@ require_type_annotated_api_methods = True
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
-

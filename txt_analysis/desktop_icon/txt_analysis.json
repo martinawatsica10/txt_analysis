@@ -1,0 +1,20 @@
+{
+ "app": "txt_analysis",
+ "creation": "2026-04-20 12:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon": "book-open",
+ "logo_url": "/assets/txt_analysis/images/txt_analysis_logo.svg",
+ "icon_type": "Link",
+ "idx": 0,
+ "label": "Txt Analysis",
+ "link_to": "Txt Analysis",
+ "link_type": "Workspace Sidebar",
+ "modified": "2026-04-20 12:00:00.000000",
+ "name": "Txt Analysis",
+ "owner": "Administrator",
+ "restrict_removal": 0,
+ "roles": [],
+ "standard": 1
+}

@@ -1,0 +1,70 @@
+{
+ "add_total_row": 0,
+ "add_translate_data": 0,
+ "columns": [],
+ "creation": "2026-04-21 15:13:10.279996",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [
+  {
+   "default": "All",
+   "fieldname": "entity_category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "mandatory": 0,
+   "options": "All\nPeople\nPlaces\nSides",
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "label": "Analysis date from",
+   "mandatory": 0,
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "to_date",
+   "fieldtype": "Date",
+   "label": "Analysis date to",
+   "mandatory": 0,
+   "wildcard_filter": 0
+  },
+  {
+   "default": "1",
+   "fieldname": "min_mentions",
+   "fieldtype": "Int",
+   "label": "Minimum mentions",
+   "mandatory": 0,
+   "wildcard_filter": 0
+  },
+  {
+   "default": "500",
+   "fieldname": "top_n",
+   "fieldtype": "Int",
+   "label": "Max rows per category",
+   "mandatory": 0,
+   "wildcard_filter": 0
+  }
+ ],
+ "idx": 0,
+ "is_standard": "Yes",
+ "modified": "2026-04-22 18:09:16.521099",
+ "modified_by": "Administrator",
+ "module": "Txt Analysis",
+ "name": "TA Entity Rollup",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "Content Analysis",
+ "report_name": "TA Entity Rollup",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Desk User"
+  }
+ ],
+ "timeout": 0
+}

@@ -1,0 +1,51 @@
+{
+ "add_total_row": 0,
+ "apply_user_permissions": 1,
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [
+  {
+   "fieldname": "country",
+   "fieldtype": "Data",
+   "label": "Country",
+   "mandatory": 0,
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "source_type",
+   "fieldtype": "Data",
+   "label": "Source type",
+   "mandatory": 0,
+   "wildcard_filter": 0
+  },
+  {
+   "default": "0",
+   "fieldname": "min_importance",
+   "fieldtype": "Float",
+   "label": "Minimum importance",
+   "mandatory": 0,
+   "wildcard_filter": 0
+  },
+  {
+   "default": "40",
+   "fieldname": "limit_rows",
+   "fieldtype": "Int",
+   "label": "Max rows",
+   "mandatory": 0,
+   "wildcard_filter": 0
+  }
+ ],
+ "is_standard": "Yes",
+ "modified": "2026-04-21 14:00:00",
+ "module": "Txt Analysis",
+ "name": "TA Top Sources By Importance",
+ "owner": "Administrator",
+ "ref_doctype": "Research Source",
+ "report_name": "TA Top Sources By Importance",
+ "report_type": "Script Report",
+ "roles": [
+  {"role": "System Manager"},
+  {"role": "Desk User"}
+ ]
+}

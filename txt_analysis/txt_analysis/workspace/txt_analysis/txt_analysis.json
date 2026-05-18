@@ -1,0 +1,487 @@
+{
+ "app": "txt_analysis",
+ "charts": [
+  {
+   "chart_name": "TA Research Content Trend",
+   "label": "Content over time"
+  },
+  {
+   "chart_name": "TA Source Types Distribution",
+   "label": "Sources by type"
+  },
+  {
+   "chart_name": "TA Classification Overview",
+   "label": "Analysis by classification"
+  },
+  {
+   "chart_name": "TA Pipeline by Status",
+   "label": "Content pipeline"
+  }
+ ],
+ "content": "[{\"id\":\"ta-b1\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Research Sources\",\"col\":3}},{\"id\":\"ta-b2\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Research Contents\",\"col\":3}},{\"id\":\"ta-b3\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Content Analysis Rows\",\"col\":3}},{\"id\":\"ta-b5\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"ta-b6\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\" style=\\\"font-size:15px\\\">Analytics</span>\",\"col\":12}},{\"id\":\"ta-b7\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Content over time\",\"col\":12}},{\"id\":\"ta-b8\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Sources by type\",\"col\":4}},{\"id\":\"ta-b9\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Analysis by classification\",\"col\":4}},{\"id\":\"ta-b9b\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Content pipeline\",\"col\":4}},{\"id\":\"ta-b10\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"ta-b11\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\" style=\\\"font-size:15px\\\">Quick access: lists, pipeline, dashboards &amp; reports</span>\",\"col\":12}},{\"id\":\"ta-b12\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Research Source\",\"col\":3}},{\"id\":\"ta-b13\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Research Content\",\"col\":3}},{\"id\":\"ta-b14\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Content Analysis\",\"col\":3}},{\"id\":\"ta-b16\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"New Research Content\",\"col\":3}},{\"id\":\"ta-b17\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Content pipeline\",\"col\":3}},{\"id\":\"ta-b18\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Sources dashboard\",\"col\":3}},{\"id\":\"ta-b19\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"TA Overview Dashboard\",\"col\":3}},{\"id\":\"ta-b20\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Summary Metrics\",\"col\":3}},{\"id\":\"ta-b21\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Full library export\",\"col\":3}},{\"id\":\"ta-b22\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Analysis coverage\",\"col\":3}},{\"id\":\"ta-b23\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Missing analysis\",\"col\":3}},{\"id\":\"ta-b23a\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Relationship map\",\"col\":3}},{\"id\":\"ta-b23e\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Activity timeline\",\"col\":3}},{\"id\":\"ta-b23b\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Entity rollup\",\"col\":3}},{\"id\":\"ta-b23c\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Cross-content links\",\"col\":3}},{\"id\":\"ta-b23d\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Pipeline overview\",\"col\":3}},{\"id\":\"ta-b24\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"ta-b25\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\" style=\\\"font-size:15px\\\">Recent activity</span>\",\"col\":12}},{\"id\":\"ta-b26\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Recent Research Content\",\"col\":12}},{\"id\":\"ta-b27\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"ta-b28\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\" style=\\\"font-size:15px\\\">More reports &amp; tools (sidebar)</span>\",\"col\":12}}]",
+ "creation": "2026-04-20 12:00:00",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "book-open",
+ "idx": 0,
+ "indicator_color": "blue",
+ "is_hidden": 0,
+ "label": "Txt Analysis",
+ "links": [
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Data Import",
+   "link_count": 0,
+   "link_to": "Data Import",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Data Export",
+   "link_count": 0,
+   "link_to": "Data Export",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "File",
+   "link_count": 0,
+   "link_to": "File",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Print Format",
+   "link_count": 0,
+   "link_to": "Print Format",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "TA Research Full Data",
+   "link_count": 0,
+   "link_to": "TA Research Full Data",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Research Source",
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "TA Summary Metrics",
+   "link_count": 0,
+   "link_to": "TA Summary Metrics",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Research Source",
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "TA Sources By Type",
+   "link_count": 0,
+   "link_to": "TA Sources By Type",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Research Source",
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "TA Sources By Country",
+   "link_count": 0,
+   "link_to": "TA Sources By Country",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Research Source",
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "TA Content By Source",
+   "link_count": 0,
+   "link_to": "TA Content By Source",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Research Content",
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "TA Analysis Coverage",
+   "link_count": 0,
+   "link_to": "TA Analysis Coverage",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Research Content",
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "TA Content Without Analysis",
+   "link_count": 0,
+   "link_to": "TA Content Without Analysis",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Research Content",
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "TA Geographic Distribution",
+   "link_count": 0,
+   "link_to": "TA Geographic Distribution",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Research Source",
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "TA Classification Distribution",
+   "link_count": 0,
+   "link_to": "TA Classification Distribution",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Content Analysis",
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "TA Top Sources By Importance",
+   "link_count": 0,
+   "link_to": "TA Top Sources By Importance",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Research Source",
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "TA Cross Content Relations",
+   "link_count": 0,
+   "link_to": "TA Cross Content Relations",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Research Content",
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "TA Entity Rollup",
+   "link_count": 0,
+   "link_to": "TA Entity Rollup",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Content Analysis",
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "TA Pipeline Overview",
+   "link_count": 0,
+   "link_to": "TA Pipeline Overview",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Research Content",
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "TA SQL Sources Snapshot",
+   "link_count": 0,
+   "link_to": "TA SQL Sources Snapshot",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Research Source",
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "TA Recent Contents",
+   "link_count": 0,
+   "link_to": "TA Recent Contents",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Research Content",
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "TA Monthly Activity",
+   "link_count": 0,
+   "link_to": "TA Monthly Activity",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Research Content",
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "TA Data Quality Metrics",
+   "link_count": 0,
+   "link_to": "TA Data Quality Metrics",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Research Source",
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "TA All Contents With Sources",
+   "link_count": 0,
+   "link_to": "TA All Contents With Sources",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Research Content",
+   "type": "Link"
+  },
+  {
+   "dependencies": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "TA All Analysis Flat",
+   "link_count": 0,
+   "link_to": "TA All Analysis Flat",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Content Analysis",
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-04-22 01:22:41.359727",
+ "modified_by": "soso@so.com",
+ "module": "Txt Analysis",
+ "name": "Txt Analysis",
+ "number_cards": [
+  {
+   "label": "Research Sources",
+   "number_card_name": "TA Research Sources Count"
+  },
+  {
+   "label": "Research Contents",
+   "number_card_name": "TA Research Contents Count"
+  },
+  {
+   "label": "Content Analysis Rows",
+   "number_card_name": "TA Content Analysis Count"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [
+  {
+   "document_type": "Research Content",
+   "label": "Recent Research Content",
+   "quick_list_filter": "[]"
+  }
+ ],
+ "restrict_to_domain": "",
+ "roles": [],
+ "sequence_id": 40.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Research Source",
+   "link_to": "Research Source",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Research Content",
+   "link_to": "Research Content",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Content Analysis",
+   "link_to": "Content Analysis",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "New",
+   "label": "New Research Content",
+   "link_to": "Research Content",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "Kanban",
+   "kanban_board": "TA Research Content Pipeline",
+   "label": "Content pipeline",
+   "link_to": "Research Content",
+   "type": "DocType"
+  },
+  {
+   "color": "Cyan",
+   "doc_view": "Dashboard",
+   "label": "Sources dashboard",
+   "link_to": "Research Source",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "label": "TA Overview Dashboard",
+   "link_to": "TA Research Overview",
+   "type": "Dashboard"
+  },
+  {
+   "color": "Orange",
+   "label": "Summary Metrics",
+   "link_to": "TA Summary Metrics",
+   "report_ref_doctype": "Research Source",
+   "type": "Report"
+  },
+  {
+   "color": "Orange",
+   "label": "Full library export",
+   "link_to": "TA Research Full Data",
+   "report_ref_doctype": "Research Source",
+   "type": "Report"
+  },
+  {
+   "color": "Red",
+   "label": "Analysis coverage",
+   "link_to": "TA Analysis Coverage",
+   "report_ref_doctype": "Research Content",
+   "type": "Report"
+  },
+  {
+   "color": "Pink",
+   "label": "Missing analysis",
+   "link_to": "TA Content Without Analysis",
+   "report_ref_doctype": "Research Content",
+   "type": "Report"
+  },
+  {
+   "color": "Blue",
+   "label": "Relationship map",
+   "link_to": "research-network",
+   "type": "Page"
+  },
+  {
+   "color": "Cyan",
+   "label": "Activity timeline",
+   "link_to": "research-timeline",
+   "type": "Page"
+  },
+  {
+   "color": "Orange",
+   "label": "Entity rollup",
+   "link_to": "TA Entity Rollup",
+   "report_ref_doctype": "Content Analysis",
+   "type": "Report"
+  },
+  {
+   "color": "Cyan",
+   "label": "Cross-content links",
+   "link_to": "TA Cross Content Relations",
+   "report_ref_doctype": "Research Content",
+   "type": "Report"
+  },
+  {
+   "color": "Green",
+   "label": "Pipeline overview",
+   "link_to": "TA Pipeline Overview",
+   "report_ref_doctype": "Research Content",
+   "type": "Report"
+  },
+  {
+   "color": "Yellow",
+   "doc_view": "Calendar",
+   "label": "Research calendar",
+   "link_to": "Research Content",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "label": "Recent contents",
+   "link_to": "TA Recent Contents",
+   "report_ref_doctype": "Research Content",
+   "type": "Report"
+  },
+  {
+   "color": "Cyan",
+   "label": "Monthly activity",
+   "link_to": "TA Monthly Activity",
+   "report_ref_doctype": "Research Content",
+   "type": "Report"
+  },
+  {
+   "color": "Red",
+   "label": "Data quality",
+   "link_to": "TA Data Quality Metrics",
+   "report_ref_doctype": "Research Source",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "label": "All contents + sources",
+   "link_to": "TA All Contents With Sources",
+   "report_ref_doctype": "Research Content",
+   "type": "Report"
+  }
+ ],
+ "title": "Txt Analysis",
+ "type": "Workspace"
+}

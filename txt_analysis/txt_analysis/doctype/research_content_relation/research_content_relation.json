@@ -1,0 +1,65 @@
+{
+ "actions": [],
+ "autoname": "hash",
+ "creation": "2026-04-21 12:00:00",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "relation_type",
+  "related_content",
+  "column_break_rcr",
+  "strength",
+  "note"
+ ],
+ "fields": [
+  {
+   "fieldname": "relation_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Relation type",
+   "options": "Same topic\nCorroborates\nContradicts\nFollow-up\nSame actor / entity\nSupporting material\nOther",
+   "reqd": 1
+  },
+  {
+   "fieldname": "related_content",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Related content",
+   "options": "Research Content",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_rcr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Optional 0\u20131 score for triage (analyst judgment).",
+   "fieldname": "strength",
+   "fieldtype": "Float",
+   "label": "Strength",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "note",
+   "fieldtype": "Small Text",
+   "label": "Note"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-04-21 12:00:00",
+ "modified_by": "Administrator",
+ "module": "Txt Analysis",
+ "name": "Research Content Relation",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 0
+}

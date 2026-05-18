@@ -1,6 +1,9 @@
 exclude: 'node_modules|.git'
 default_stages: [pre-commit]
 fail_fast: false
+# Pin Node so pre-commit/nodeenv does not scrape nodejs.org for "latest" (can break on some nodeenv versions).
+default_language_version:
+  node: 20.11.0
 
 
 repos:
@@ -9,7 +12,7 @@ repos:
     hooks:
       - id: trailing-whitespace
         files: "txt_analysis.*"
-        exclude: ".*json$|.*txt$|.*csv|.*md|.*svg"
+        exclude: ".*json$|.*txt$|.*csv|.*md|.*svg|.*/public/js/bundles/.*"
       - id: check-merge-conflict
       - id: check-ast
       - id: check-json
@@ -39,6 +42,7 @@ repos:
         exclude: |
             (?x)^(
                 txt_analysis/public/dist/.*|
+                txt_analysis/public/js/bundles/.*|
                 .*node_modules.*|
                 .*boilerplate.*|
                 txt_analysis/templates/includes/.*|
@@ -56,6 +60,7 @@ repos:
         exclude: |
             (?x)^(
                 txt_analysis/public/dist/.*|
+                txt_analysis/public/js/bundles/.*|
                 cypress/.*|
                 .*node_modules.*|
                 .*boilerplate.*|

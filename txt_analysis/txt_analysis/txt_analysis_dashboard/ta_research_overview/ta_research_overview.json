@@ -1,0 +1,47 @@
+{
+ "cards": [
+  {
+   "card": "TA Research Sources Count"
+  },
+  {
+   "card": "TA Research Contents Count"
+  },
+  {
+   "card": "TA Content Analysis Count"
+  },
+  {
+   "card": "Sum of Source_importance"
+  }
+ ],
+ "chart_options": "{\"colors\": [\"#2490EF\", \"#48BB74\", \"#F5B041\", \"#935EFF\", \"#E67E22\", \"#1ABC9C\"]}",
+ "charts": [
+  {
+   "chart": "TA Research Content Trend",
+   "width": "Full"
+  },
+  {
+   "chart": "TA Source Types Distribution",
+   "width": "Half"
+  },
+  {
+   "chart": "TA Classification Overview",
+   "width": "Half"
+  },
+  {
+   "chart": "TA Countries Overview",
+   "width": "Full"
+  }
+ ],
+ "creation": "2026-04-21 00:35:23.726435",
+ "dashboard_name": "TA Research Overview",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2026-04-21 15:29:06.708668",
+ "modified_by": "soso@so.com",
+ "module": "Txt Analysis",
+ "name": "TA Research Overview",
+ "owner": "Administrator"
+}

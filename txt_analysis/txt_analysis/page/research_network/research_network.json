@@ -1,0 +1,22 @@
+{
+ "content": null,
+ "docstatus": 0,
+ "doctype": "Page",
+ "icon": "git-branch",
+ "idx": 0,
+ "modified": "2026-04-21 12:00:00",
+ "module": "Txt Analysis",
+ "name": "research-network",
+ "page_name": "research-network",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Desk User"
+  }
+ ],
+ "standard": "Yes",
+ "system_page": 0,
+ "title": "Research relationship map"
+}
