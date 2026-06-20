@@ -13,7 +13,6 @@ from frappe.modules.import_file import import_file_by_path
 WORKSPACE_REL_PATH = ("workspace", "txt_analysis", "txt_analysis.json")
 DASHBOARD_REL_PATH = ("txt_analysis_dashboard", "ta_research_overview", "ta_research_overview.json")
 PRINT_FORMAT_REL_PATH = (
-	"txt_analysis",
 	"print_format",
 	"ta_research_content_summary",
 	"ta_research_content_summary.json",

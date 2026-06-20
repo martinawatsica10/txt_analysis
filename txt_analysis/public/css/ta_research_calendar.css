@@ -1,0 +1,26 @@
+/* Research Content calendar — pipeline status colours (get_css_class → ta-cal-*) */
+.fc-event.ta-cal-capture,
+.fc-h-event.ta-cal-capture .fc-event-main {
+	background-color: #6c757d;
+	border-color: #6c757d;
+}
+.fc-event.ta-cal-triage,
+.fc-h-event.ta-cal-triage .fc-event-main {
+	background-color: #2490ef;
+	border-color: #2490ef;
+}
+.fc-event.ta-cal-in-analysis,
+.fc-h-event.ta-cal-in-analysis .fc-event-main {
+	background-color: #fd8b00;
+	border-color: #fd8b00;
+}
+.fc-event.ta-cal-published,
+.fc-h-event.ta-cal-published .fc-event-main {
+	background-color: #29cd42;
+	border-color: #29cd42;
+}
+.fc-event.ta-cal-archived,
+.fc-h-event.ta-cal-archived .fc-event-main {
+	background-color: #484848;
+	border-color: #484848;
+}

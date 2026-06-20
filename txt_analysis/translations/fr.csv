@@ -1,121 +1,341 @@
-About,À propos,
-Accounts,Comptes,
-Activity timeline,Chronologie d’activité,
-Analysis Date,Date d’analyse,
-Analysis date from,Date d’analyse (de),
-Analysis date to,Date d’analyse (à),
-Archived,Archivé,
-Body,Corps,
-Capture,Capture,
-Category,Catégorie,
-City,Ville,
-Classification,Classification,
-Classification contains,La classification contient,
-Content,Contenu,
-Content Analysis,Analyse de contenu,
-Content Date,Date du contenu,
-Content created from,Contenu créé du,
-Content created to,Contenu créé au,
-Contradicts,Contredit,
-Coordinates,Coordonnées,
-Corroborates,Corrobore,
-Country,Pays,
-Country contains,Le pays contient,
-Created from,Créé du,
-Created to,Créé au,
-Cross-references,Renvois croisés,
-Date Entry,Date de saisie,
-Description,Description,
-Desk User,Utilisateur Desk,
-Details,Détails,
-Document,Document,
-Follow-up,Suivi,
-Frappe Support,Support Frappe,
-From title contains,Le titre source contient,
-Importance,Importance,
-In Analysis,En analyse,
-Keyboard Shortcuts,Raccourcis clavier,
-Last N days,N derniers jours,
-Latitude/longitude or combined string (maps SQLite list_coordinates).,Latitude/longitude ou chaîne combinée (équivalent SQLite list_coordinates).,
-Limit to source,Limiter à la source,
-Link / Reference,Lien / Référence,
-"Link this item to other research contents (same story, follow-ups, corroboration, etc.). Shown on the relationship map.","Liez cet élément à d’autres contenus de recherche (même sujet, suivis, corroboration, etc.). Visible sur la carte des relations.",
-Max rows,Nombre max. de lignes,
-Max rows per category,Nombre max. de lignes par catégorie,
-Minimum content count,Nombre minimum de contenus,
-Minimum content rows,Nombre minimum de lignes de contenu,
-Minimum importance,Importance minimale,
-Minimum mentions,Mentions minimales,
-Note,Note,
-Optional 0–1 score for triage (analyst judgment).,Score facultatif entre 0 et 1 pour le tri (appréciation de l’analyste).,
-Other,Autre,
-Ownership,Propriété,
-People,Personnes,
-Pipeline status,Statut du pipeline,
-Places,Lieux,
-Primary Attachment,Pièce jointe principale,
-"Primary narrative or evidence item. Link a source, track pipeline status, attach files, and cross-reference related contents. Content Analysis rows extract entities and classifications.","Récit principal ou élément de preuve. Liez une source, suivez le statut du pipeline, joignez des fichiers et croisez les contenus associés. Les lignes d’analyse de contenu extraient entités et classifications.",
-Published,Publié,
-Related content,Contenu associé,
-Related contents,Contenus associés,
-Relation type,Type de relation,
-Research Content,Contenu de recherche,
-Research Content Relation,Relation de contenu de recherche,
-Research Source,Source de recherche,
-Research relationship map,Carte des relations de recherche,
-Row limit,Limite de lignes,
-Same actor / entity,Même acteur / entité,
-Same topic,Même sujet,
-Sides,Côtés,
-Single primary file; add more attachments via the sidebar File list after save.,Un fichier principal ; ajoutez des pièces jointes via la liste Fichiers de la barre latérale après enregistrement.,
-Source,Source,
-Source Name,Nom de la source,
-Source type,Type de source,
-Strength,Force,
-"Structured extraction for one research content: classification, entities (people, places, sides), and coordinates. Multiple analysis rows per content are allowed.","Extraction structurée pour un contenu de recherche : classification, entités (personnes, lieux, camps), coordonnées. Plusieurs lignes d’analyse par contenu sont autorisées.",
-Supporting material,Matériel de soutien,
-System Health,État du système,
-System Manager,Gestionnaire système,
-TA All Analysis Flat,TA — Toutes les analyses (plat),
-TA All Contents With Sources,TA — Tous les contenus avec sources,
-TA Analysis Coverage,TA — Couverture d’analyse,
-TA Avg Content Importance By Source,TA — Importance moyenne du contenu par source,
-TA Avg Importance By City,TA — Importance moyenne par ville,
-TA Avg Importance By Country,TA — Importance moyenne par pays,
-TA Classification Distribution,TA — Distribution des classifications,
-TA Content By Source,TA — Contenu par source,
-TA Content Importance Bands,TA — Bandes d’importance du contenu,
-TA Content Rows By Country,TA — Lignes de contenu par pays,
-TA Content Stats By Source Type,TA — Statistiques de contenu par type de source,
-TA Content Without Analysis,TA — Contenu sans analyse,
-TA Contents With Analysis,TA — Contenus avec analyse,
-TA Cross Content Relations,TA — Relations entre contenus,
-TA Data Quality Metrics,TA — Indicateurs de qualité des données,
-TA Entity Rollup,TA — Synthèse par entité,
-TA Geographic Distribution,TA — Distribution géographique,
-TA Monthly Activity,TA — Activité mensuelle,
-TA Most Active Sources,TA — Sources les plus actives,
-TA Most Analyzed Contents,TA — Contenus les plus analysés,
-TA People Field Groups Legacy,TA — Groupes champ personnes (hérité),
-TA Pipeline Overview,TA — Vue d’ensemble du pipeline,
-TA Places Field Groups Legacy,TA — Groupes champ lieux (hérité),
-TA Recent Additions 7 Days,TA — Ajouts récents (7 jours),
-TA Recent Contents,TA — Contenus récents,
-TA Research Full Data,TA — Données complètes de recherche,
-TA SQL Sources Snapshot,TA — Instantané SQL des sources,
-TA Source Importance Bands,TA — Bandes d’importance des sources,
-TA Source Statistics,TA — Statistiques des sources,
-TA Source Type Avg Importance,TA — Importance moyenne par type de source,
-TA Sources By City,TA — Sources par ville,
-TA Sources By Country,TA — Sources par pays,
-TA Sources By Type,TA — Sources par type,
-TA Sources Without Content,TA — Sources sans contenu,
-TA Summary Metrics,TA — Synthèse des indicateurs,
-TA Top Sources By Importance,TA — Principales sources par importance,
-Title,Titre,
-Title contains,Le titre contient,
-To title contains,Le titre cible contient,
-Triage,Tri,
-Txt Analysis,Analyse de textes,
-Type,Type,
-"Who or what produced the material (outlet, person, channel). Contents inherit geographic and type context from the source.","Qui ou quoi a produit le matériau (média, personne, chaîne). Les contenus héritent du contexte géographique et de type de la source.",
+A research content item cannot reference itself in related contents.,Un contenu de recherche ne peut pas se référencer lui-même dans les contenus associés.
+About,À propos
+Accounts,Comptes
+Action Description,Description de l’action
+Action Type,Type d’action
+Activity timeline,Chronologie d’activité
+All,Tout
+All contents + sources,Tous les contenus et sources
+Analysis,Analyse
+Analysis Date,Date d’analyse
+Analysis Doc,Document d’analyse
+Analysis by classification,Analyse par classification
+Analysis coverage,Couverture d’analyse
+Analysis date,Date d’analyse
+Analysis date from,Date d’analyse (de)
+Analysis date to,Date d’analyse (à)
+Analysis rows,Lignes d’analyse
+Analytics,Analytique
+Analyzed,Analysé
+Analyzed Contents,Contenus analysés
+Analyzed means at least one Content Analysis row points at the research content.,« Analysé » signifie qu’au moins une ligne d’analyse de contenu pointe vers le contenu de recherche.
+Archived,Archivé
+Attachment folder,Dossier des pièces jointes
+Attachment folder is only available after the document is saved.,Le dossier des pièces jointes n’est disponible qu’après l’enregistrement du document.
+Average of Source_importance,Moyenne de l’importance de la source
+Average of source importance,Moyenne de l’importance de la source
+Averages use numeric importance fields; nulls are ignored by SQL.,Les moyennes utilisent les champs d’importance numériques ; SQL ignore les valeurs nulles.
+Avg,Moy.
+Avg Content Importance,Importance moyenne du contenu
+Avg Source Importance,Importance moyenne de la source
+Avg content importance,Importance moyenne du contenu
+Avg imp.,Imp. moy.
+Avg importance,Importance moyenne
+Bad Promise constructor,Constructeur Promise invalide
+Band,Bande
+"Blue: sources. Green: research contents. Orange: analysis rows. Drag to pan, scroll to zoom. Double-click a node to open its document. Toggle node groups to simplify dense graphs.","Bleu : sources. Vert : contenus de recherche. Orange : lignes d’analyse. Faites glisser pour déplacer, défilez pour zoomer. Double-cliquez sur un nœud pour ouvrir son document. Activez ou désactivez les groupes de nœuds pour simplifier les graphes denses."
+Body,Corps
+Bucket,Regroupement
+Capture,Capture
+Category,Catégorie
+City,Ville
+Classification,Classification
+Classification contains,La classification contient
+Classifications,Classifications
+Cnt Importance,Importance (contenu)
+Content,Contenu
+Content Analysis,Analyse de contenu
+Content Analysis Rows,Lignes d’analyse de contenu
+Content Count,Nombre de contenus
+Content Date,Date du contenu
+Content Doc,Document de contenu
+Content Preview,Aperçu du contenu
+Content count,Nombre de contenus
+Content created from,Contenu créé du
+Content created to,Contenu créé au
+Content over time,Contenu dans le temps
+Content pipeline,Pipeline de contenu
+Content preview,Aperçu du contenu
+Content rows,Lignes de contenu
+Contents,Contenus
+Contents With Analysis,Contenus avec analyse
+Contents w/ analysis,Contenus avec analyse
+Context,Contexte
+Contradicts,Contredit
+Coordinates,Coordonnées
+Corroborates,Corrobore
+Count,Nombre
+Country,Pays
+Country contains,Le pays contient
+Counts Content Analysis rows by classification string (not by research content).,Compte les lignes d’analyse de contenu par libellé de classification (pas par contenu de recherche).
+Counts research contents by Pipeline status (Capture → Published).,Compte les contenus de recherche par statut de pipeline (Capture → Publié).
+Coverage,Couverture
+Coverage %,Couverture %
+Coverage % = analyzed contents ÷ all contents in the filtered set.,Couverture % = contenus analysés ÷ tous les contenus dans l’ensemble filtré.
+Created,Créé
+Created from,Créé du
+Created to,Créé au
+Cross-content links,Liens entre contenus
+Cross-links,Liens croisés
+Cross-reference depth,Profondeur des renvois croisés
+Cross-references,Renvois croisés
+Dashboards,Tableaux de bord
+Data Export,Export de données
+Data Import,Import de données
+Data export,Export de données
+Data quality,Qualité des données
+Data tools,Outils de données
+Date Entry,Date de saisie
+Date range (optional),Plage de dates (facultatif)
+Description,Description
+Desk User,Utilisateur Desk
+Details,Détails
+Distinct sources,Sources distinctes
+Distinct tokens,Jetons distincts
+Doc columns open the live record; preview is trimmed plain text from the editor.,Les colonnes document ouvrent l’enregistrement en direct ; l’aperçu est du texte brut extrait de l’éditeur.
+Document,Document
+Duplicate,Dupliquer
+Duplicate related content: {0},Dupliquer le contenu associé : {0}
+Each row is one cross-reference you defined between two research contents.,Chaque ligne est un renvoi croisé que vous avez défini entre deux contenus de recherche.
+Email,E-mail
+Entity,Entité
+"Entity roll-up (people, places, sides)","Synthèse par entité (personnes, lieux, camps)"
+Entity rollup,Synthèse par entité
+Export CSV,Exporter CSV
+Export JSON,Exporter JSON
+Export nodes CSV,Exporter les nœuds CSV
+Export started,Export démarré
+Exported,Exporté
+Field Name,Nom du champ
+File,Fichier
+Filter by analysis date or partial classification text.,Filtrez par date d’analyse ou extrait de texte de classification.
+Filter by analysis date range and category; set minimum mentions to trim noise.,Filtrez par plage de dates d’analyse et catégorie ; définissez un minimum de mentions pour réduire le bruit.
+Focus content (optional),Contenu focal (facultatif)
+Follow-up,Suivi
+Frappe,Frappe
+Frappe Support,Support Frappe
+From (doc),De (document)
+From title,Du titre
+From title contains,Le titre source contient
+Full library export,Export complet de la bibliothèque
+Full library join,Jointure complète de la bibliothèque
+Graph budget,Budget du graphe
+High importance,Importance élevée
+Home,Accueil
+How to use this report,Comment utiliser ce rapport
+IP Address,Adresse IP
+Importance,Importance
+In Analysis,En analyse
+Keyboard Shortcuts,Raccourcis clavier
+Last N days,N derniers jours
+Last content,Dernier contenu
+Latitude/longitude or combined string (maps SQLite list_coordinates).,Latitude/longitude ou chaîne combinée (équivalent SQLite list_coordinates).
+Leave status empty for all buckets; pick one to chart a single slice vs the rest in the table.,Laissez le statut vide pour tous les segments ; choisissez-en un pour le graphique d’une seule part par rapport au reste du tableau.
+Limit to source,Limiter à la source
+Link / Reference,Lien / Référence
+"Link this item to other research contents (same story, follow-ups, corroboration, etc.). Shown on the relationship map.","Liez cet élément à d’autres contenus de recherche (même sujet, suivis, corroboration, etc.). Visible sur la carte des relations."
+Load more,Charger plus
+Maps & timeline,Cartes et chronologie
+"Matches label, detail, document name, classification","Correspond à l’étiquette, le détail, le nom du document, la classification"
+Max rows,Nombre max. de lignes
+Max rows per category,Nombre max. de lignes par catégorie
+Medium importance,Importance moyenne
+Mentions,Mentions
+Metric,Indicateur
+Metric definitions,Définitions des indicateurs
+Minimum content count,Nombre minimum de contenus
+Minimum content rows,Nombre minimum de lignes de contenu
+Minimum importance,Importance minimale
+Minimum mentions,Mentions minimales
+Missing analysis,Analyse manquante
+Month,Mois
+Monthly activity,Activité mensuelle
+More reports & tools (sidebar),Autres rapports et outils (barre latérale)
+More reports &amp; tools (sidebar),Autres rapports et outils (barre latérale)
+Network library not available,Bibliothèque réseau indisponible
+New Research Content,Nouveau contenu de recherche
+New Value,Nouvelle valeur
+Newest first. Filters run on the server. Large limits use paged loading (Load more). Export includes everything loaded so far.,Les plus récents d’abord. Les filtres s’exécutent sur le serveur. Les grandes limites utilisent un chargement paginé (Charger plus). L’export inclut tout ce qui a été chargé jusqu’ici.
+No events match the current filters.,Aucun événement ne correspond aux filtres actuels.
+No nodes to export — refresh or relax filters.,Aucun nœud à exporter — actualisez ou assouplissez les filtres.
+No status,Aucun statut
+Not analyzed,Non analysé
+Not permitted to access this document.,Accès à ce document non autorisé.
+Note,Note
+Nothing to export — adjust filters or refresh.,Rien à exporter — modifiez les filtres ou actualisez.
+Old Value,Ancienne valeur
+One content can appear under several classifications if it has multiple analysis rows.,Un contenu peut apparaître sous plusieurs classifications s’il a plusieurs lignes d’analyse.
+One row per source–content–analysis combination; sources repeat when they have many items.,Une ligne par combinaison source–contenu–analyse ; les sources se répètent lorsqu’elles ont de nombreux éléments.
+Open research content,Ouvrir le contenu de recherche
+Opening File Manager…,Ouverture du gestionnaire de fichiers…
+Optional 0–1 score for triage (analyst judgment).,Score facultatif entre 0 et 1 pour le tri (appréciation de l’analyste).
+Optional source filter limits the universe to one research source.,Le filtre source facultatif limite l’univers à une seule source de recherche.
+Other,Autre
+Ownership,Propriété
+Pair this list with the interactive Research relationship map on the workspace.,Associez cette liste à la carte interactive des relations de recherche dans l’espace de travail.
+Pair with the Content pipeline Kanban on the workspace for operational triage.,Associez au tableau Kanban du pipeline de contenu pour le tri opérationnel.
+People,Personnes
+People field,Champ personnes
+Pipeline & calendar,Pipeline et calendrier
+Pipeline metric (average),Indicateur de pipeline (moyenne)
+Pipeline overview,Vue d’ensemble du pipeline
+Pipeline status,Statut du pipeline
+Places,Lieux
+Places field,Champ lieux
+Preview,Aperçu
+Primary Attachment,Pièce jointe principale
+"Primary narrative or evidence item. Link a source, track pipeline status, attach files, and cross-reference related contents. Content Analysis rows extract entities and classifications.","Récit principal ou élément de preuve. Liez une source, suivez le statut du pipeline, joignez des fichiers et croisez les contenus associés. Les lignes d’analyse de contenu extraient entités et classifications."
+Print,Imprimer
+Print & email,Imprimer et e-mail
+Print Format,Format d’impression
+Promise,Promise
+Published,Publié
+"Quick access: lists, pipeline, dashboards & reports","Accès rapide : listes, pipeline, tableaux de bord et rapports"
+"Quick access: lists, pipeline, dashboards &amp; reports","Accès rapide : listes, pipeline, tableaux de bord et rapports"
+Recent Research Content,Contenu de recherche récent
+Recent activity,Activité récente
+Recent contents,Contenus récents
+Record ID,ID d’enregistrement
+Record type,Type d’enregistrement
+Refresh,Actualiser
+Related content,Contenu associé
+Related contents,Contenus associés
+Relation,Relation
+Relation type,Type de relation
+Relationship map,Carte des relations
+Report,Rapport
+Reports,Rapports
+Research Content,Contenu de recherche
+Research Content Relation,Relation de contenu de recherche
+Research Content {0} does not exist.,Le contenu de recherche {0} n’existe pas.
+Research Contents,Contenus de recherche
+Research Source,Source de recherche
+Research Sources,Sources de recherche
+Research calendar,Calendrier de recherche
+Research contents,Contenus de recherche
+Research library,Bibliothèque de recherche
+Research relationship map,Carte des relations de recherche
+Row count,Nombre de lignes
+Row limit,Limite de lignes
+Rows,Lignes
+Same actor / entity,Même acteur / entité
+Same topic,Même sujet
+Search,Rechercher
+Server error,Erreur serveur
+Session ID,ID de session
+Show analysis nodes,Afficher les nœuds d’analyse
+Show contents,Afficher les contenus
+Show sources,Afficher les sources
+Sides,Côtés
+Single primary file; add more attachments via the sidebar File list after save.,Un fichier principal ; ajoutez des pièces jointes via la liste Fichiers de la barre latérale après enregistrement.
+Source,Source
+Source Doc,Document source
+Source Name,Nom de la source
+Source Type,Type de source
+Source importance (sum),Importance de la source (somme)
+Source name,Nom de la source
+Source type,Type de source
+Sources,Sources
+Sources (rows),Sources (lignes)
+Sources With Content,Sources avec contenu
+Sources by type,Sources par type
+Sources dashboard,Tableau des sources
+Sources with content / contents with analysis measure link coverage (not uniqueness of joins).,« Sources avec contenu / contenus avec analyse » mesurent la couverture des liens (pas l’unicité des jointures).
+Src Importance,Importance source
+Strength,Force
+"Structured extraction for one research content: classification, entities (people, places, sides), and coordinates. Multiple analysis rows per content are allowed.","Extraction structurée pour un contenu de recherche : classification, entités (personnes, lieux, camps), coordonnées. Plusieurs lignes d’analyse par contenu sont autorisées."
+Sum of Source_importance,Somme de l’importance de la source
+Sum of source importance,Somme de l’importance de la source
+Summary Metrics,Synthèse des indicateurs
+Supporting material,Matériel de soutien
+System Health,État du système
+System Manager,Gestionnaire système
+TA All Analysis Flat,TA — Toutes les analyses (plat)
+TA All Contents With Sources,TA — Tous les contenus avec sources
+TA Analysis Coverage,TA — Couverture d’analyse
+TA Avg Content Importance By Source,TA — Importance moyenne du contenu par source
+TA Avg Importance By City,TA — Importance moyenne par ville
+TA Avg Importance By Country,TA — Importance moyenne par pays
+TA Classification Distribution,TA — Distribution des classifications
+TA Classification Overview,TA — Vue d’ensemble des classifications
+TA Content Analysis Count,TA — Nombre d’analyses de contenu
+TA Content By Source,TA — Contenu par source
+TA Content Importance Bands,TA — Bandes d’importance du contenu
+TA Content Rows By Country,TA — Lignes de contenu par pays
+TA Content Stats By Source Type,TA — Statistiques de contenu par type de source
+TA Content Without Analysis,TA — Contenu sans analyse
+TA Contents With Analysis,TA — Contenus avec analyse
+TA Countries Overview,TA — Vue d’ensemble des pays
+TA Cross Content Relations,TA — Relations entre contenus
+TA Data Quality Metrics,TA — Indicateurs de qualité des données
+TA Entity Rollup,TA — Synthèse par entité
+TA Geographic Distribution,TA — Distribution géographique
+TA Monthly Activity,TA — Activité mensuelle
+TA Most Active Sources,TA — Sources les plus actives
+TA Most Analyzed Contents,TA — Contenus les plus analysés
+TA Overview Dashboard,TA — Tableau de bord d’ensemble
+TA People Field Groups Legacy,TA — Groupes champ personnes (hérité)
+TA Pipeline Overview,TA — Vue d’ensemble du pipeline
+TA Places Field Groups Legacy,TA — Groupes champ lieux (hérité)
+TA Recent Additions 7 Days,TA — Ajouts récents (7 jours)
+TA Recent Contents,TA — Contenus récents
+TA Research Content Pipeline,TA — Pipeline de contenu de recherche
+TA Research Content Trend,TA — Tendance du contenu de recherche
+TA Research Contents Count,TA — Nombre de contenus de recherche
+TA Research Full Data,TA — Données complètes de recherche
+TA Research Overview,TA — Vue d’ensemble de la recherche
+TA Research Sources Count,TA — Nombre de sources de recherche
+TA SQL Sources Snapshot,TA — Instantané SQL des sources
+TA Source Importance Bands,TA — Bandes d’importance des sources
+TA Source Statistics,TA — Statistiques des sources
+TA Source Type Avg Importance,TA — Importance moyenne par type de source
+TA Source Types Distribution,TA — Distribution des types de sources
+TA Sources By City,TA — Sources par ville
+TA Sources By Country,TA — Sources par pays
+TA Sources By Type,TA — Sources par type
+TA Sources Without Content,TA — Sources sans contenu
+TA Summary Metrics,TA — Synthèse des indicateurs
+TA Top Sources By Importance,TA — Principales sources par importance
+Table Name,Nom de la table
+Target,Cible
+The relationship map requires the bundled vis-network assets. Run bench build --app txt_analysis after installing Node dependencies (yarn install in the txt_analysis app folder).,La carte des relations nécessite les ressources vis-network incluses. Exécutez bench build --app txt_analysis après avoir installé les dépendances Node (yarn install dans le dossier de l’app txt_analysis).
+"The server returned a non-JSON response (HTTP {0}). Open Developer Tools → Network, select the failed request (e.g. savedocs), and read the Response tab to see the real error.","Le serveur a renvoyé une réponse non JSON (HTTP {0}). Ouvrez les outils de développement → Réseau, sélectionnez la requête en échec (p. ex. savedocs), et lisez l’onglet Réponse pour voir l’erreur."
+Timestamp,Horodatage
+Title,Titre
+Title contains,Le titre contient
+To (doc),Vers (document)
+To title,Vers le titre
+To title contains,Le titre cible contient
+"Tokens are split on commas, semicolons, and newlines (same rules as desk autocomplete).","Les jetons sont séparés par virgules, points-virgules et sauts de ligne (mêmes règles que l’autocomplétion du bureau)."
+Total Analysis Rows,Total des lignes d’analyse
+Total Contents,Total des contenus
+Total Sources,Total des sources
+Total contents,Total des contenus
+"Totals are row counts in each primary table (sources, contents, analysis rows).","Les totaux sont des nombres de lignes dans chaque table principale (sources, contenus, lignes d’analyse)."
+Triage,Tri
+Txt Analysis,Analyse de textes
+Txt Analysis home,Accueil Analyse de textes
+Txt Analysis: Analysis coverage report,Analyse de textes : rapport de couverture d’analyse
+Txt Analysis: Content Analysis,Analyse de textes : analyse de contenu
+Txt Analysis: Content Kanban,Analyse de textes : Kanban contenu
+Txt Analysis: Full data report,Analyse de textes : rapport données complètes
+Txt Analysis: New Research Content,Analyse de textes : nouveau contenu
+Txt Analysis: Overview dashboard,Analyse de textes : tableau de bord d’ensemble
+Txt Analysis: Research Contents,Analyse de textes : contenus de recherche
+Txt Analysis: Research Source dashboard view,Analyse de textes : vue tableau des sources
+Txt Analysis: Research Sources,Analyse de textes : sources de recherche
+Txt Analysis: Summary metrics report,Analyse de textes : rapport des indicateurs
+Txt Analysis: attachment folder ensure failed,Analyse de textes : échec de la création du dossier de pièces jointes
+Type,Type
+Unhandled promise rejection,Rejet de Promise non géré
+Unsupported DocType for Txt Analysis file folders.,Type de document non pris en charge pour les dossiers de fichiers Analyse de textes.
+"Use filters below to narrow by source, pipeline status, dates, title, or classification.","Utilisez les filtres ci-dessous pour restreindre par source, statut de pipeline, dates, titre ou classification."
+Use filters to narrow by relation type or title text on either side.,Utilisez les filtres pour restreindre par type de relation ou texte de titre de part et d’autre.
+Use the chart for the top entities; scroll the grid for the long tail.,Utilisez le graphique pour les entités principales ; faites défiler la grille pour la longue traîne.
+Value,Valeur
+Values,Valeurs
+"Who or what produced the material (outlet, person, channel). Contents inherit geographic and type context from the source.","Qui ou quoi a produit le matériau (média, personne, chaîne). Les contenus héritent du contexte géographique et de type de la source."
+edge,arête
+label,étiquette
+node,nœud
+species,espèce

@@ -1,121 +1,341 @@
-About,عن,
-Accounts,الحسابات,
-Activity timeline,الجدول الزمني للنشاط,
-Analysis Date,تاريخ التحليل,
-Analysis date from,تاريخ التحليل من,
-Analysis date to,تاريخ التحليل إلى,
-Archived,مؤرشف,
-Body,المتن,
-Capture,التقاط,
-Category,الفئة,
-City,المدينة,
-Classification,التصنيف,
-Classification contains,التصنيف يحتوي,
-Content,محتوى,
-Content Analysis,تحليل المحتوى,
-Content Date,تاريخ المحتوى,
-Content created from,المحتوى المُنشأ من,
-Content created to,المحتوى المُنشأ إلى,
-Contradicts,يتناقض,
-Coordinates,الإحداثيات,
-Corroborates,يؤكد,
-Country,البلد,
-Country contains,البلد يحتوي,
-Created from,تاريخ الإنشاء من,
-Created to,تاريخ الإنشاء إلى,
-Cross-references,مراجع متقاطعة,
-Date Entry,تاريخ الإدخال,
-Description,الوصف,
-Desk User,مستخدم المكتب,
-Details,التفاصيل,
-Document,وثيقة,
-Follow-up,متابعة,
-Frappe Support,دعم فرابيه,
-From title contains,العنوان المصدر يحتوي,
-Importance,الأهمية,
-In Analysis,قيد التحليل,
-Keyboard Shortcuts,اختصارات لوحة المفاتيح,
-Last N days,آخر N يومًا,
-Latitude/longitude or combined string (maps SQLite list_coordinates).,خط عرض/طول أو سلسلة مجمّعة (مطابقة list_coordinates في SQLite).,
-Limit to source,تحديد إلى مصدر,
-Link / Reference,رابط / مرجع,
-"Link this item to other research contents (same story, follow-ups, corroboration, etc.). Shown on the relationship map.",اربط هذا العنصر بمحتويات بحث أخرى (نفس القصة، المتابعات، التأكيد، إلخ). يظهر على خريطة العلاقات.,
-Max rows,الحد الأقصى للصفوف,
-Max rows per category,الحد الأقصى للصفوف لكل فئة,
-Minimum content count,الحد الأدنى لعدد المحتويات,
-Minimum content rows,الحد الأدنى لصفوف المحتوى,
-Minimum importance,الحد الأدنى للأهمية,
-Minimum mentions,الحد الأدنى للإشارات,
-Note,ملاحظة,
-Optional 0–1 score for triage (analyst judgment).,درجة اختيارية من 0 إلى 1 للفرز (اجتهاد المحلل).,
-Other,آخر,
-Ownership,الملكية,
-People,الأشخاص,
-Pipeline status,حالة مسار العمل,
-Places,الأماكن,
-Primary Attachment,المرفق الرئيسي,
-"Primary narrative or evidence item. Link a source, track pipeline status, attach files, and cross-reference related contents. Content Analysis rows extract entities and classifications.",سرد رئيسي أو عنصر دليل. اربط مصدرًا، تتبع حالة المسار، أرفق ملفات، واربط محتويات ذات صلة. تستخرج صفوف تحليل المحتوى الكيانات والتصنيفات.,
-Published,منشور,
-Related content,محتوى ذو صلة,
-Related contents,محتويات ذات صلة,
-Relation type,نوع العلاقة,
-Research Content,محتوى البحث,
-Research Content Relation,علاقة محتوى البحث,
-Research Source,مصدر البحث,
-Research relationship map,خريطة علاقات البحث,
-Row limit,حد الصفوف,
-Same actor / entity,نفس الفاعل / الكيان,
-Same topic,نفس الموضوع,
-Sides,الجهات,
-Single primary file; add more attachments via the sidebar File list after save.,ملف رئيسي واحد؛ أضف مرفقات من قائمة الملفات في الشريط الجانبي بعد الحفظ.,
-Source,المصدر,
-Source Name,اسم المصدر,
-Source type,نوع المصدر,
-Strength,القوة,
-"Structured extraction for one research content: classification, entities (people, places, sides), and coordinates. Multiple analysis rows per content are allowed.",استخراج منظم لمحتوى بحث واحد: التصنيف، الكيانات (أشخاص، أماكن، جهات)، والإحداثيات. يُسمح بعدة صفوف تحليل لكل محتوى.,
-Supporting material,مواد داعمة,
-System Health,صحة النظام,
-System Manager,مدير النظام,
-TA All Analysis Flat,TA كل التحليلات مسطحة,
-TA All Contents With Sources,TA كل المحتويات مع المصادر,
-TA Analysis Coverage,TA تغطية التحليل,
-TA Avg Content Importance By Source,TA متوسط أهمية المحتوى حسب المصدر,
-TA Avg Importance By City,TA متوسط الأهمية حسب المدينة,
-TA Avg Importance By Country,TA متوسط الأهمية حسب البلد,
-TA Classification Distribution,TA توزيع التصنيفات,
-TA Content By Source,TA المحتوى حسب المصدر,
-TA Content Importance Bands,TA نطاقات أهمية المحتوى,
-TA Content Rows By Country,TA صفوف المحتوى حسب البلد,
-TA Content Stats By Source Type,TA إحصاءات المحتوى حسب نوع المصدر,
-TA Content Without Analysis,TA محتوى بلا تحليل,
-TA Contents With Analysis,TA محتويات مع تحليل,
-TA Cross Content Relations,TA علاقات بين المحتويات,
-TA Data Quality Metrics,TA مقاييس جودة البيانات,
-TA Entity Rollup,TA تجميع الكيانات,
-TA Geographic Distribution,TA التوزيع الجغرافي,
-TA Monthly Activity,TA النشاط الشهري,
-TA Most Active Sources,TA أكثر المصادر نشاطًا,
-TA Most Analyzed Contents,TA أكثر المحتويات تحليلاً,
-TA People Field Groups Legacy,TA مجموعات حقل الأشخاص (قديم),
-TA Pipeline Overview,TA نظرة عامة على المسار,
-TA Places Field Groups Legacy,TA مجموعات حقل الأماكن (قديم),
-TA Recent Additions 7 Days,TA إضافات أخيرة 7 أيام,
-TA Recent Contents,TA محتويات حديثة,
-TA Research Full Data,TA بيانات البحث الكاملة,
-TA SQL Sources Snapshot,TA لقطة SQL للمصادر,
-TA Source Importance Bands,TA نطاقات أهمية المصدر,
-TA Source Statistics,TA إحصاءات المصدر,
-TA Source Type Avg Importance,TA متوسط الأهمية حسب نوع المصدر,
-TA Sources By City,TA المصادر حسب المدينة,
-TA Sources By Country,TA المصادر حسب البلد,
-TA Sources By Type,TA المصادر حسب النوع,
-TA Sources Without Content,TA مصادر بلا محتوى,
-TA Summary Metrics,TA ملخص المؤشرات,
-TA Top Sources By Importance,TA أهم المصادر حسب الأهمية,
-Title,عنوان,
-Title contains,العنوان يحتوي,
-To title contains,العنوان الهدف يحتوي,
-Triage,الفرز,
-Txt Analysis,تحليل النصوص,
-Type,يكتب,
-"Who or what produced the material (outlet, person, channel). Contents inherit geographic and type context from the source.",من أو ما أنتج المادة (منفذ، شخص، قناة). ترث المحتويات السياق الجغرافي والنوعي من المصدر.,
+A research content item cannot reference itself in related contents.,لا يمكن أن يشير عنصر محتوى بحث إلى نفسه في المحتويات ذات الصلة.
+About,حول
+Accounts,الحسابات
+Action Description,وصف الإجراء
+Action Type,نوع الإجراء
+Activity timeline,الجدول الزمني للنشاط
+All,الكل
+All contents + sources,كل المحتويات والمصادر
+Analysis,التحليل
+Analysis Date,تاريخ التحليل
+Analysis Doc,مستند التحليل
+Analysis by classification,التحليل حسب التصنيف
+Analysis coverage,تغطية التحليل
+Analysis date,تاريخ التحليل
+Analysis date from,تاريخ التحليل من
+Analysis date to,تاريخ التحليل إلى
+Analysis rows,صفوف التحليل
+Analytics,التحليلات
+Analyzed,تم تحليله
+Analyzed Contents,محتويات تم تحليلها
+Analyzed means at least one Content Analysis row points at the research content.,«مُحلَّل» يعني وجود صف تحليل محتوى واحد على الأقل يشير إلى محتوى البحث.
+Archived,مؤرشف
+Attachment folder,مجلد المرفقات
+Attachment folder is only available after the document is saved.,مجلد المرفقات متاح فقط بعد حفظ المستند.
+Average of Source_importance,متوسط أهمية المصدر
+Average of source importance,متوسط أهمية المصدر
+Averages use numeric importance fields; nulls are ignored by SQL.,تستخدم المتوسطات حقول الأهمية الرقمية؛ يتجاهل SQL القيم الفارغة.
+Avg,المتوسط
+Avg Content Importance,متوسط أهمية المحتوى
+Avg Source Importance,متوسط أهمية المصدر
+Avg content importance,متوسط أهمية المحتوى
+Avg imp.,متوسطة الأهمية
+Avg importance,متوسط الأهمية
+Bad Promise constructor,بناء Promise غير صالح
+Band,نطاق
+"Blue: sources. Green: research contents. Orange: analysis rows. Drag to pan, scroll to zoom. Double-click a node to open its document. Toggle node groups to simplify dense graphs.",أزرق: المصادر. أخضر: محتويات البحث. برتقالي: صفوف التحليل. اسحب للتحريك، مرر للتكبير. انقر نقرًا مزدوجًا على عقدة لفتح مستندها. بدّل مجموعات العقد لتبسيط الرسوم الكثيفة.
+Body,المتن
+Bucket,دلو / فئة
+Capture,التقاط
+Category,الفئة
+City,المدينة
+Classification,التصنيف
+Classification contains,التصنيف يحتوي
+Classifications,التصنيفات
+Cnt Importance,أهمية المحتوى
+Content,المحتوى
+Content Analysis,تحليل المحتوى
+Content Analysis Rows,صفوف تحليل المحتوى
+Content Count,عدد المحتويات
+Content Date,تاريخ المحتوى
+Content Doc,مستند المحتوى
+Content Preview,معاينة المحتوى
+Content count,عدد المحتويات
+Content created from,المحتوى المُنشأ من
+Content created to,المحتوى المُنشأ إلى
+Content over time,المحتوى عبر الزمن
+Content pipeline,مسار المحتوى
+Content preview,معاينة المحتوى
+Content rows,صفوف المحتوى
+Contents,المحتويات
+Contents With Analysis,محتويات بها تحليل
+Contents w/ analysis,محتويات مع تحليل
+Context,السياق
+Contradicts,يتناقض
+Coordinates,الإحداثيات
+Corroborates,يؤكد
+Count,العدد
+Country,البلد
+Country contains,البلد يحتوي
+Counts Content Analysis rows by classification string (not by research content).,يعدّ صفوف تحليل المحتوى حسب نص التصنيف (وليس حسب محتوى البحث).
+Counts research contents by Pipeline status (Capture → Published).,يعدّ محتويات البحث حسب حالة المسار (التقاط → منشور).
+Coverage,التغطية
+Coverage %,نسبة التغطية %
+Coverage % = analyzed contents ÷ all contents in the filtered set.,نسبة التغطية % = المحتويات المحلّلة ÷ كل المحتويات في المجموعة المصفّاة.
+Created,تاريخ الإنشاء
+Created from,تاريخ الإنشاء من
+Created to,تاريخ الإنشاء إلى
+Cross-content links,روابط بين المحتويات
+Cross-links,روابط متقاطعة
+Cross-reference depth,عمق المراجع المتقاطعة
+Cross-references,مراجع متقاطعة
+Dashboards,لوحات المعلومات
+Data Export,تصدير البيانات
+Data Import,استيراد البيانات
+Data export,تصدير البيانات
+Data quality,جودة البيانات
+Data tools,أدوات البيانات
+Date Entry,تاريخ الإدخال
+Date range (optional),نطاق التاريخ (اختياري)
+Description,الوصف
+Desk User,مستخدم المكتب
+Details,التفاصيل
+Distinct sources,مصادر مميزة
+Distinct tokens,رموز مميزة
+Doc columns open the live record; preview is trimmed plain text from the editor.,أعمدة المستند تفتح السجل الحي؛ المعاينة نص عادي مقتطع من المحرر.
+Document,المستند
+Duplicate,تكرار
+Duplicate related content: {0},تكرار محتوى ذي صلة: {0}
+Each row is one cross-reference you defined between two research contents.,كل صف مرجع متقاطع عرّفته بين محتويي بحث.
+Email,البريد الإلكتروني
+Entity,الكيان
+"Entity roll-up (people, places, sides)",تجميع الكيانات (أشخاص، أماكن، جهات)
+Entity rollup,تجميع الكيانات
+Export CSV,تصدير CSV
+Export JSON,تصدير JSON
+Export nodes CSV,تصدير العقد CSV
+Export started,بدأ التصدير
+Exported,تم التصدير
+Field Name,اسم الحقل
+File,ملف
+Filter by analysis date or partial classification text.,صفِّ حسب تاريخ التحليل أو جزء من نص التصنيف.
+Filter by analysis date range and category; set minimum mentions to trim noise.,صفِّ حسب نطاق تاريخ التحليل والفئة؛ عيّن حدًا أدنى للإشارات لإزالة الضجيج.
+Focus content (optional),محتوى التركيز (اختياري)
+Follow-up,متابعة
+Frappe,Frappe
+Frappe Support,دعم Frappe
+From (doc),من (مستند)
+From title,من العنوان
+From title contains,العنوان المصدر يحتوي
+Full library export,تصدير المكتبة كاملة
+Full library join,ربط كامل للمكتبة
+Graph budget,ميزانية الرسم
+High importance,أهمية عالية
+Home,الرئيسية
+How to use this report,كيفية استخدام هذا التقرير
+IP Address,عنوان IP
+Importance,الأهمية
+In Analysis,قيد التحليل
+Keyboard Shortcuts,اختصارات لوحة المفاتيح
+Last N days,آخر N يومًا
+Last content,آخر محتوى
+Latitude/longitude or combined string (maps SQLite list_coordinates).,خط عرض/طول أو سلسلة مجمّعة (مطابقة list_coordinates في SQLite).
+Leave status empty for all buckets; pick one to chart a single slice vs the rest in the table.,اترك الحالة فارغة لكل الفئات؛ اختر واحدة لرسم شريحة واحدة مقابل البقية في الجدول.
+Limit to source,تحديد إلى مصدر
+Link / Reference,رابط / مرجع
+"Link this item to other research contents (same story, follow-ups, corroboration, etc.). Shown on the relationship map.",اربط هذا العنصر بمحتويات بحث أخرى (نفس القصة، المتابعات، التأكيد، إلخ). يظهر على خريطة العلاقات.
+Load more,تحميل المزيد
+Maps & timeline,الخرائط والجدول الزمني
+"Matches label, detail, document name, classification",يطابق التسمية، التفاصيل، اسم المستند، التصنيف
+Max rows,الحد الأقصى للصفوف
+Max rows per category,الحد الأقصى للصفوف لكل فئة
+Medium importance,أهمية متوسطة
+Mentions,الإشارات
+Metric,المؤشر
+Metric definitions,تعريفات المؤشرات
+Minimum content count,الحد الأدنى لعدد المحتويات
+Minimum content rows,الحد الأدنى لصفوف المحتوى
+Minimum importance,الحد الأدنى للأهمية
+Minimum mentions,الحد الأدنى للإشارات
+Missing analysis,تحليل مفقود
+Month,شهر
+Monthly activity,النشاط الشهري
+More reports & tools (sidebar),المزيد من التقارير والأدوات (الشريط الجانبي)
+More reports &amp; tools (sidebar),المزيد من التقارير والأدوات (الشريط الجانبي)
+Network library not available,مكتبة الشبكة غير متوفرة
+New Research Content,محتوى بحث جديد
+New Value,قيمة جديدة
+Newest first. Filters run on the server. Large limits use paged loading (Load more). Export includes everything loaded so far.,الأحدث أولاً. تُنفَّذ المرشحات على الخادم. الحدود الكبيرة تستخدم تحميلًا صفحيًا (تحميل المزيد). يتضمن التصدير كل ما تم تحميله حتى الآن.
+No events match the current filters.,لا توجد أحداث تطابق المرشحات الحالية.
+No nodes to export — refresh or relax filters.,لا عقد للتصدير — حدّث أو خفّف المرشحات.
+No status,لا حالة
+Not analyzed,غير محلّل
+Not permitted to access this document.,غير مسموح بالوصول إلى هذا المستند.
+Note,ملاحظة
+Nothing to export — adjust filters or refresh.,لا شيء للتصدير — عدّل المرشحات أو حدّث.
+Old Value,قيمة قديمة
+One content can appear under several classifications if it has multiple analysis rows.,قد يظهر المحتوى تحت عدة تصنيفات إن كان له عدة صفوف تحليل.
+One row per source–content–analysis combination; sources repeat when they have many items.,صف واحد لكل مجموعة مصدر–محتوى–تحليل؛ تتكرر المصادر عندما يكون لديها عناصر كثيرة.
+Open research content,فتح محتوى البحث
+Opening File Manager…,جارٍ فتح مدير الملفات…
+Optional 0–1 score for triage (analyst judgment).,درجة اختيارية من 0 إلى 1 للفرز (اجتهاد المحلل).
+Optional source filter limits the universe to one research source.,مرشح المصدر الاختياري يحدّ الكون بمصدر بحث واحد.
+Other,أخرى
+Ownership,الملكية
+Pair this list with the interactive Research relationship map on the workspace.,ازم هذا القائمة بخريطة علاقات البحث التفاعلية في مساحة العمل.
+Pair with the Content pipeline Kanban on the workspace for operational triage.,ازمها مع لوحة كانبان مسار المحتوى في مساحة العمل للفرز التشغيلي.
+People,الأشخاص
+People field,حقل الأشخاص
+Pipeline & calendar,المسار والتقويم
+Pipeline metric (average),مؤشر المسار (متوسط)
+Pipeline overview,نظرة عامة على المسار
+Pipeline status,حالة مسار العمل
+Places,الأماكن
+Places field,حقل الأماكن
+Preview,معاينة
+Primary Attachment,المرفق الرئيسي
+"Primary narrative or evidence item. Link a source, track pipeline status, attach files, and cross-reference related contents. Content Analysis rows extract entities and classifications.",سرد رئيسي أو عنصر دليل. اربط مصدرًا، تتبع حالة المسار، أرفق ملفات، واربط محتويات ذات صلة. تستخرج صفوف تحليل المحتوى الكيانات والتصنيفات.
+Print,طباعة
+Print & email,طباعة وبريد
+Print Format,تنسيق الطباعة
+Promise,Promise
+Published,منشور
+"Quick access: lists, pipeline, dashboards & reports",وصول سريع: القوائم، المسار، لوحات المعلومات والتقارير
+"Quick access: lists, pipeline, dashboards &amp; reports",وصول سريع: القوائم، المسار، لوحات المعلومات والتقارير
+Recent Research Content,محتوى بحث حديث
+Recent activity,النشاط الأخير
+Recent contents,المحتويات الحديثة
+Record ID,معرّف السجل
+Record type,نوع السجل
+Refresh,تحديث
+Related content,محتوى ذو صلة
+Related contents,محتويات ذات صلة
+Relation,علاقة
+Relation type,نوع العلاقة
+Relationship map,خريطة العلاقات
+Report,تقرير
+Reports,التقارير
+Research Content,محتوى البحث
+Research Content Relation,علاقة محتوى البحث
+Research Content {0} does not exist.,محتوى البحث {0} غير موجود.
+Research Contents,محتويات البحث
+Research Source,مصدر البحث
+Research Sources,مصادر البحث
+Research calendar,تقويم البحث
+Research contents,محتويات البحث
+Research library,مكتبة البحث
+Research relationship map,خريطة علاقات البحث
+Row count,عدد الصفوف
+Row limit,حد الصفوف
+Rows,صفوف
+Same actor / entity,نفس الفاعل / الكيان
+Same topic,نفس الموضوع
+Search,بحث
+Server error,خطأ في الخادم
+Session ID,معرّف الجلسة
+Show analysis nodes,إظهار عقد التحليل
+Show contents,إظهار المحتويات
+Show sources,إظهار المصادر
+Sides,الجهات
+Single primary file; add more attachments via the sidebar File list after save.,ملف رئيسي واحد؛ أضف مرفقات من قائمة الملفات في الشريط الجانبي بعد الحفظ.
+Source,المصدر
+Source Doc,مستند المصدر
+Source Name,اسم المصدر
+Source Type,نوع المصدر
+Source importance (sum),أهمية المصدر (مجموع)
+Source name,اسم المصدر
+Source type,نوع المصدر
+Sources,المصادر
+Sources (rows),المصادر (صفوف)
+Sources With Content,مصادر لها محتوى
+Sources by type,المصادر حسب النوع
+Sources dashboard,لوحة المصادر
+Sources with content / contents with analysis measure link coverage (not uniqueness of joins).,«مصادر لها محتوى / محتويات بها تحليل» تقيس تغطية الربط (وليس تفرّد الربط).
+Src Importance,أهمية المصدر
+Strength,القوة
+"Structured extraction for one research content: classification, entities (people, places, sides), and coordinates. Multiple analysis rows per content are allowed.",استخراج منظم لمحتوى بحث واحد: التصنيف، الكيانات (أشخاص، أماكن، جهات)، والإحداثيات. يُسمح بعدة صفوف تحليل لكل محتوى.
+Sum of Source_importance,مجموع أهمية المصدر
+Sum of source importance,مجموع أهمية المصدر
+Summary Metrics,ملخص المؤشرات
+Supporting material,مواد داعمة
+System Health,صحة النظام
+System Manager,مدير النظام
+TA All Analysis Flat,TA كل التحليلات مسطحة
+TA All Contents With Sources,TA كل المحتويات مع المصادر
+TA Analysis Coverage,TA تغطية التحليل
+TA Avg Content Importance By Source,TA متوسط أهمية المحتوى حسب المصدر
+TA Avg Importance By City,TA متوسط الأهمية حسب المدينة
+TA Avg Importance By Country,TA متوسط الأهمية حسب البلد
+TA Classification Distribution,TA توزيع التصنيفات
+TA Classification Overview,TA نظرة عامة على التصنيف
+TA Content Analysis Count,TA عدد تحليلات المحتوى
+TA Content By Source,TA المحتوى حسب المصدر
+TA Content Importance Bands,TA نطاقات أهمية المحتوى
+TA Content Rows By Country,TA صفوف المحتوى حسب البلد
+TA Content Stats By Source Type,TA إحصاءات المحتوى حسب نوع المصدر
+TA Content Without Analysis,TA محتوى بلا تحليل
+TA Contents With Analysis,TA محتويات مع تحليل
+TA Countries Overview,TA نظرة عامة على البلدان
+TA Cross Content Relations,TA علاقات بين المحتويات
+TA Data Quality Metrics,TA مقاييس جودة البيانات
+TA Entity Rollup,TA تجميع الكيانات
+TA Geographic Distribution,TA التوزيع الجغرافي
+TA Monthly Activity,TA النشاط الشهري
+TA Most Active Sources,TA أكثر المصادر نشاطًا
+TA Most Analyzed Contents,TA أكثر المحتويات تحليلاً
+TA Overview Dashboard,TA لوحة النظرة العامة
+TA People Field Groups Legacy,TA مجموعات حقل الأشخاص (قديم)
+TA Pipeline Overview,TA نظرة عامة على المسار
+TA Places Field Groups Legacy,TA مجموعات حقل الأماكن (قديم)
+TA Recent Additions 7 Days,TA إضافات أخيرة 7 أيام
+TA Recent Contents,TA محتويات حديثة
+TA Research Content Pipeline,TA مسار محتوى البحث
+TA Research Content Trend,TA اتجاه محتوى البحث
+TA Research Contents Count,TA عدد محتويات البحث
+TA Research Full Data,TA بيانات البحث الكاملة
+TA Research Overview,TA نظرة عامة على البحث
+TA Research Sources Count,TA عدد مصادر البحث
+TA SQL Sources Snapshot,TA لقطة SQL للمصادر
+TA Source Importance Bands,TA نطاقات أهمية المصدر
+TA Source Statistics,TA إحصاءات المصدر
+TA Source Type Avg Importance,TA متوسط الأهمية حسب نوع المصدر
+TA Source Types Distribution,TA توزيع أنواع المصادر
+TA Sources By City,TA المصادر حسب المدينة
+TA Sources By Country,TA المصادر حسب البلد
+TA Sources By Type,TA المصادر حسب النوع
+TA Sources Without Content,TA مصادر بلا محتوى
+TA Summary Metrics,TA ملخص المؤشرات
+TA Top Sources By Importance,TA أهم المصادر حسب الأهمية
+Table Name,اسم الجدول
+Target,الهدف
+The relationship map requires the bundled vis-network assets. Run bench build --app txt_analysis after installing Node dependencies (yarn install in the txt_analysis app folder).,خريطة العلاقات تتطلب موارد vis-network المجمّعة. نفّذ bench build --app txt_analysis بعد تثبيت اعتمادات Node (yarn install في مجلد تطبيق txt_analysis).
+"The server returned a non-JSON response (HTTP {0}). Open Developer Tools → Network, select the failed request (e.g. savedocs), and read the Response tab to see the real error.",أعاد الخادم استجابة ليست JSON (HTTP {0}). افتح أدوات المطور → الشبكة، اختر الطلب الفاشل (مثل savedocs)، واقرأ تبويب الاستجابة لمعرفة الخطأ.
+Timestamp,الطابع الزمني
+Title,العنوان
+Title contains,العنوان يحتوي
+To (doc),إلى (مستند)
+To title,إلى العنوان
+To title contains,العنوان الهدف يحتوي
+"Tokens are split on commas, semicolons, and newlines (same rules as desk autocomplete).",تُقسَم الرموز على الفواصل والفاصلة المنقوطة وأسطر جديدة (نفس قواعد الإكمال التلقائي في المكتب).
+Total Analysis Rows,إجمالي صفوف التحليل
+Total Contents,إجمالي المحتويات
+Total Sources,إجمالي المصادر
+Total contents,إجمالي المحتويات
+"Totals are row counts in each primary table (sources, contents, analysis rows).",الإجماليات هي أعداد الصفوف في كل جدول أساسي (مصادر، محتويات، صفوف تحليل).
+Triage,الفرز
+Txt Analysis,تحليل النصوص
+Txt Analysis home,الرئيسية — تحليل النصوص
+Txt Analysis: Analysis coverage report,تحليل النصوص: تقرير تغطية التحليل
+Txt Analysis: Content Analysis,تحليل النصوص: تحليل المحتوى
+Txt Analysis: Content Kanban,تحليل النصوص: كانبان المحتوى
+Txt Analysis: Full data report,تحليل النصوص: تقرير البيانات الكاملة
+Txt Analysis: New Research Content,تحليل النصوص: محتوى بحث جديد
+Txt Analysis: Overview dashboard,تحليل النصوص: لوحة النظرة العامة
+Txt Analysis: Research Contents,تحليل النصوص: محتويات البحث
+Txt Analysis: Research Source dashboard view,تحليل النصوص: عرض لوحة مصادر البحث
+Txt Analysis: Research Sources,تحليل النصوص: مصادر البحث
+Txt Analysis: Summary metrics report,تحليل النصوص: تقرير ملخص المؤشرات
+Txt Analysis: attachment folder ensure failed,تحليل النصوص: فشل ضمان مجلد المرفقات
+Type,النوع
+Unhandled promise rejection,رفض Promise غير معالج
+Unsupported DocType for Txt Analysis file folders.,نوع مستند غير مدعوم لمجلدات ملفات تحليل النصوص.
+"Use filters below to narrow by source, pipeline status, dates, title, or classification.",استخدم المرشحات أدناه للتضييق حسب المصدر أو حالة المسار أو التواريخ أو العنوان أو التصنيف.
+Use filters to narrow by relation type or title text on either side.,استخدم المرشحات للتضييق حسب نوع العلاقة أو نص العنوان في أي من الجانبين.
+Use the chart for the top entities; scroll the grid for the long tail.,استخدم الرسم للكيانات الأعلى؛ مرّر الشبكة للذيل الطويل.
+Value,القيمة
+Values,القيم
+"Who or what produced the material (outlet, person, channel). Contents inherit geographic and type context from the source.",من أو ما أنتج المادة (منفذ، شخص، قناة). ترث المحتويات السياق الجغرافي والنوعي من المصدر.
+edge,حافة
+label,تسمية
+node,عقدة
+species,نوع

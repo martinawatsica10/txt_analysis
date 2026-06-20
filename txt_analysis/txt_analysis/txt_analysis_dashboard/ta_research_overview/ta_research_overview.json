@@ -10,7 +10,7 @@
    "card": "TA Content Analysis Count"
   },
   {
-   "card": "Sum of Source_importance"
+   "card": "TA Sum Source Importance"
   }
  ],
  "chart_options": "{\"colors\": [\"#2490EF\", \"#48BB74\", \"#F5B041\", \"#935EFF\", \"#E67E22\", \"#1ABC9C\"]}",

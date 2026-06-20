@@ -79,9 +79,25 @@ def report_chart(
 	"""Build a frappe-charts options dict for Query Report (see query_report.js get_chart_options)."""
 	if not labels or not values:
 		return None
+
+	safe_values: list[float] = []
+	for v in values:
+		fv = flt(v)
+		if fv != fv or fv in (float("inf"), float("-inf")):  # NaN / inf
+			fv = 0.0
+		safe_values.append(fv)
+
+	if chart_type == "donut" and sum(abs(x) for x in safe_values) == 0:
+		return None
+	if chart_type == "line" and len(labels) < 2:
+		return None
+
 	return {
 		"type": chart_type,
-		"data": {"labels": labels, "datasets": [{"name": _(dataset_name), "values": values}]},
+		"data": {
+			"labels": labels,
+			"datasets": [{"name": _(dataset_name), "values": safe_values}],
+		},
 		"fieldtype": fieldtype,
 	}
 

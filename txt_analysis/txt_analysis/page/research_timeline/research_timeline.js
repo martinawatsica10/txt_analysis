@@ -77,17 +77,17 @@ frappe.pages["research-timeline"].on_page_load = function (wrapper) {
 		return t;
 	}
 
-	function badge_class(t) {
+	function type_indicator(t) {
 		if (t === "source") {
-			return "primary";
+			return "blue";
 		}
 		if (t === "content") {
-			return "success";
+			return "green";
 		}
 		if (t === "analysis") {
-			return "warning";
+			return "orange";
 		}
-		return "secondary";
+		return "gray";
 	}
 
 	function render_list(events) {
@@ -106,7 +106,7 @@ frappe.pages["research-timeline"].on_page_load = function (wrapper) {
 			item.append(
 				`<div class="d-flex justify-content-between align-items-center">
 					<strong>${frappe.utils.escape_html(e.label || "")}</strong>
-					<span class="badge badge-${badge_class(e.record_type)}">${frappe.utils.escape_html(
+					<span class="indicator-pill ${type_indicator(e.record_type)}">${frappe.utils.escape_html(
 					type_label(e.record_type)
 				)}</span>
 				</div>

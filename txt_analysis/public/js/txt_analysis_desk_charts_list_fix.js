@@ -4,6 +4,8 @@
 // - Script report "Create chart": infer numeric columns from fieldtypes when the first data row is sparse
 // - List dashboard view: render_header must not touch filter_area when hide_filters left it unset
 
+// - Donut / percentage charts: skip draw when all values are zero (avoids SVG NaN paths)
+
 $(document).on("startup", function () {
 	const PALETTE = ["#2490EF", "#48BB74", "#F5B041", "#935EFF", "#E67E22", "#1ABC9C"];
 
@@ -92,6 +94,36 @@ $(document).on("startup", function () {
 				return { numeric_fields, non_numeric_fields };
 			}
 			return _gfs.call(this, columns, data);
+		};
+	}
+
+	function chart_has_positive_total(data) {
+		const datasets = (data && data.datasets) || [];
+		for (const ds of datasets) {
+			for (const v of ds.values || ds.data || []) {
+				if (Math.abs(Number(v) || 0) > 0) {
+					return true;
+				}
+			}
+		}
+		return false;
+	}
+
+	function show_no_data_placeholder(chart) {
+		if (!chart || !chart.parent) {
+			return;
+		}
+		$(chart.parent).html(`<div class="text-muted text-center p-4">${__("No Data")}</div>`);
+	}
+
+	if (frappe.Chart && frappe.Chart.prototype && frappe.Chart.prototype.update) {
+		const _chart_update = frappe.Chart.prototype.update;
+		frappe.Chart.prototype.update = function (data) {
+			if (!chart_has_positive_total(data)) {
+				show_no_data_placeholder(this);
+				return this;
+			}
+			return _chart_update.call(this, data);
 		};
 	}
 

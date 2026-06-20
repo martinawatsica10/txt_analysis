@@ -10,6 +10,8 @@ from typing import Any
 
 import frappe
 
+from txt_analysis.api.auth import require_desk_user
+
 _TOKEN_SPLIT = re.compile(r"[,;\n]+")
 
 
@@ -48,6 +50,7 @@ def _tokens_from_field(doctype: str, fieldname: str) -> list[str]:
 @frappe.whitelist()
 def get_suggestions() -> dict[str, Any]:
 	"""Return suggestion lists for Research Source and Content Analysis forms."""
+	require_desk_user()
 	return {
 		"research_source": {
 			"source_type": _distinct_pluck("Research Source", "source_type"),

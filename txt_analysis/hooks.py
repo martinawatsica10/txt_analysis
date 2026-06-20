@@ -36,11 +36,14 @@ add_to_apps_screen = [
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/txt_analysis/css/txt_analysis.css"
+app_include_css = ["/assets/txt_analysis/css/ta_research_calendar.css"]
 app_include_js = [
+	"/assets/txt_analysis/js/txt_analysis_desk_config.js",
 	"/assets/txt_analysis/js/txt_analysis_desk_api_error_compat.js",
 	"/assets/txt_analysis/js/txt_analysis_sidebar_header_safe.js",
 	"/assets/txt_analysis/js/txt_analysis_desk_charts_list_fix.js",
 	"/assets/txt_analysis/js/txt_analysis_autocomplete.js",
+	"/assets/txt_analysis/js/txt_analysis_list_shared.js",
 	"/assets/txt_analysis/js/txt_analysis_desk_shortcuts.js",
 	"/assets/txt_analysis/js/ta_frappe_native_desk.js",
 ]
@@ -169,10 +172,6 @@ scheduler_events = {
 	"daily": [
 		"txt_analysis.tasks.daily",
 	],
-}
-
-doctype_calendar_js = {
-	"Research Content": "public/js/research_content_calendar.js",
 }
 
 # Testing

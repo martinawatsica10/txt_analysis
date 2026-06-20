@@ -11,6 +11,8 @@ from typing import Any
 import frappe
 from frappe.utils import cint
 
+from txt_analysis.api.auth import require_desk_user
+
 
 def _clamp_limit(limit: int) -> int:
 	return max(10, min(int(limit or 200), 400))
@@ -195,6 +197,7 @@ def get_research_network(
 
 	Responses are cached **per user** for ~75s unless ``no_cache=1`` (use after edits).
 	"""
+	require_desk_user()
 	limit_n = _clamp_limit(limit)
 	depth_n = _clamp_depth(depth)
 	bust = cint(no_cache, 0)

@@ -13,6 +13,8 @@ import frappe
 from frappe import _
 from frappe.utils import cint, get_datetime, getdate
 
+from txt_analysis.api.auth import require_desk_user
+
 # Max rows loaded per underlying DocType before merge/sort (production safety valve).
 _TIMELINE_MAX_PER_TYPE = 8000
 
@@ -320,6 +322,7 @@ def get_timeline_events(
 	At most ``_TIMELINE_MAX_PER_TYPE`` rows are loaded **per** DocType; if your site
 	exceeds that per type, the newest events after sorting may omit very old rows.
 	"""
+	require_desk_user()
 	limit_n = _timeline_limit(limit)
 	filtered = _build_filtered_timeline_events(limit_n, record_types, search, from_date, to_date)
 	out: list[dict[str, Any]] = []
@@ -355,6 +358,7 @@ def get_timeline_events_page(
 	The merged list is bounded by the same per-doctype fetch caps as the single-shot API;
 	very deep offsets may exhaust the in-memory window—narrow filters or date ranges if needed.
 	"""
+	require_desk_user()
 	page_n = max(1, min(cint(page_size, 50), 200))
 	offset = _decode_timeline_cursor(cursor)
 	window = max(200, min(cint(fetch_window, 800), 2500))
